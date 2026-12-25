@@ -1,2 +1,183 @@
 # ComputerVision-Projects
-in progress now...
+
+A collection of production-ready computer vision solutions and video analytics pipelines featuring custom **YOLOv8/YOLO11** object detection, **MediaPipe** pose tracking, and **OpenCV** image and video processing.
+
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/Ultralytics_YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+---
+
+## Projects Showcase
+
+| Project | Domain | Key Technologies | Directory |
+|:---|:---|:---|:---|
+| **PoseTrack-Squat-Coach** | Pose Estimation & Rep Counting | MediaPipe, OpenCV, Python | [`PoseTrack-Squat-Coach`](./PoseTrack-Squat-Coach) |
+| **YOLO-Traffic-Analyzer** | Vehicle Detection & Traffic Analytics | Ultralytics YOLO, OpenCV, Python | [`YOLO-Traffic-Analyzer`](./YOLO-Traffic-Analyzer) |
+| **YOLOv8 Helmet Detection** | Safety Compliance & Object Detection | YOLOv8, OpenCV, Python | [`YOLOv8 Helmet detection`](./YOLOv8%20Helmet%20detection) |
+
+---
+
+## Project Overviews
+
+### 1. PoseTrack-Squat-Coach
+
+A computer vision-based fitness coaching system that tracks human body landmarks to analyze squat movements and automatically count repetitions.
+
+**Key Features:**
+- Real-time human pose estimation.
+- Automated body landmark tracking.
+- Joint angle calculation for movement analysis.
+- Squat repetition counting.
+- Colored pose skeleton visualization.
+- Exercise tracking and performance analytics.
+
+**Directory:** [`PoseTrack-Squat-Coach`](./PoseTrack-Squat-Coach)
+
+### 2. YOLO-Traffic-Analyzer
+
+An intelligent video analytics pipeline designed to monitor road traffic, detect vehicles, and generate visual traffic insights using YOLO-based object detection and tracking.
+
+**Key Features:**
+- Multi-class vehicle detection.
+- Real-time object tracking.
+- Automated vehicle counting.
+- Traffic video processing and analysis.
+- Annotated video output.
+- Visual demonstrations and GIF previews.
+
+**Directory:** [`YOLO-Traffic-Analyzer`](./YOLO-Traffic-Analyzer)
+
+### 3. YOLOv8 Helmet Detection
+
+A deep learning-based safety compliance system developed using a custom-trained **YOLOv8n** model to detect helmet usage in images and video streams.
+
+**Key Features:**
+- Custom-trained YOLOv8n object detection model.
+- Helmet and no-helmet classification.
+- Image and video-based detection.
+- Bounding box visualization.
+- Safety compliance monitoring.
+
+**Model Performance:**
+- Overall mAP50: **84.7%**
+
+**Directory:** [`YOLOv8 Helmet detection`](./YOLOv8%20Helmet%20detection)
+
+---
+
+## Repository Structure
+
+```text
+ComputerVision-Projects/
+│
+├── PoseTrack-Squat-Coach/
+│   └── Squat pose estimation and repetition counting
+│
+├── YOLO-Traffic-Analyzer/
+│   └── Vehicle detection and traffic analytics
+│
+├── YOLOv8 Helmet detection/
+│   └── Helmet detection and safety compliance
+│
+├── LICENSE
+└── README.md
+```
+
+---
+
+## Getting Started
+
+Follow these steps to access and run the projects.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/MobeenFatimaa/ComputerVision-Projects.git
+```
+
+### 2. Navigate to the Repository
+
+```bash
+cd ComputerVision-Projects
+```
+
+### 3. Choose a Project
+
+Navigate to the project directory you want to run.
+
+**PoseTrack-Squat-Coach**
+```bash
+cd PoseTrack-Squat-Coach
+```
+
+**YOLO-Traffic-Analyzer**
+```bash
+cd YOLO-Traffic-Analyzer
+```
+
+**YOLOv8 Helmet Detection**
+```bash
+cd "YOLOv8 Helmet detection"
+```
+
+### 4. Install Dependencies and Run
+
+Check the individual project directory for its specific:
+
+- `requirements.txt`
+- Model weights.
+- Configuration files.
+- Installation instructions.
+- Execution commands.
+
+Follow the instructions provided in the respective project README.
+
+---
+
+## Technology Stack
+
+| Category | Technologies |
+|:---|:---|
+| Programming Language | Python |
+| Computer Vision | OpenCV, MediaPipe |
+| Object Detection | Ultralytics YOLOv8, YOLO11 |
+| Deep Learning | PyTorch |
+| Pose Estimation | MediaPipe Pose |
+| Object Tracking | YOLO-based tracking |
+| Video Processing | OpenCV |
+
+## Core Areas of Expertise
+
+- Object Detection
+- Human Pose Estimation
+- Multi-Object Tracking
+- Real-Time Computer Vision
+- Video Analytics
+- Deep Learning
+- Automated Object Counting
+- Safety Compliance Detection
+- Human Movement Analysis
+
+---
+
+## License
+
+This repository is distributed under the **MIT License**. See the [`LICENSE`](./LICENSE) file for more information.
+
+---
+
+## Author
+
+**Mobeen Fatima**
+
+Machine Learning Specialist | Data Scientist | Computer Vision Developer
+
+- **GitHub:** [@MobeenFatimaa](https://github.com/MobeenFatimaa)
+- **Kaggle:** [@mobeenfatimah](https://www.kaggle.com/mobeenfatimah)
+
+---
+
+*Building intelligent computer vision solutions through machine learning, deep learning, and practical AI applications.*
