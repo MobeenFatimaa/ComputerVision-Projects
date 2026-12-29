@@ -12,7 +12,7 @@ A collection of production-ready computer vision solutions and video analytics p
       <sub><b>Workout Coach</b> (Push-Ups)</sub>
     </td>
     <td align="center" width="33%">
-      <img src="./PoseTrack-Squat-Coach/assets/squat_demo.gif" alt="PoseTrack Squat Demo" width="240" /><br />
+      <img src="./PoseTrack-Squat-Coach/assets/squat_demo1.gif" alt="PoseTrack Squat Demo" width="240" /><br />
       <sub><b>PoseTrack-Squat-Coach</b></sub>
     </td>
     <td align="center" width="33%">
