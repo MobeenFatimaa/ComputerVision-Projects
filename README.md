@@ -2,11 +2,25 @@
 
 A collection of production-ready computer vision solutions and video analytics pipelines featuring custom **YOLOv8/YOLO11** object detection, **MediaPipe** pose tracking, and **OpenCV** image and video processing.
 
-![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/Ultralytics_YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+---
+## Visual Demos
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./Workout%20Coach/assets/push_up_demo.gif" alt="Workout Coach Push-Up Demo" width="240" /><br />
+      <sub><b>Workout Coach</b> (Push-Ups)</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./PoseTrack-Squat-Coach/assets/squat_demo.gif" alt="PoseTrack Squat Demo" width="240" /><br />
+      <sub><b>PoseTrack-Squat-Coach</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./YOLO-Traffic-Analyzer/assets/traffic_demo.gif" alt="YOLO Traffic Analyzer Demo" width="240" /><br />
+      <sub><b>YOLO-Traffic-Analyzer</b></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
