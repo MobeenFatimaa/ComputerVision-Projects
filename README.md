@@ -16,7 +16,7 @@ A collection of production-ready computer vision solutions and video analytics p
       <sub><b>PoseTrack-Squat-Coach</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="./YOLO-Traffic-Analyzer/assets/traffic_demo.gif" alt="YOLO Traffic Analyzer Demo" width="240" /><br />
+      <img src="./YOLO-Traffic-Analyzer/assets/vehicle-counter-demo.gif" alt="YOLO Traffic Analyzer Demo" width="240" /><br />
       <sub><b>YOLO-Traffic-Analyzer</b></sub>
     </td>
   </tr>
