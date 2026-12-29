@@ -20,6 +20,13 @@ A collection of production-ready computer vision solutions and video analytics p
       <sub><b>YOLO-Traffic-Analyzer</b></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./YOLOv8%20Helmet%20detection/assets/demo-video3.gif" alt="YOLOv8 Helmet Detection Demo" width="240" /><br />
+      <sub><b>YOLOv8 Helmet Detection</b></sub>
+    </td>
+    <td colspan="2"></td>
+  </tr>
 </table>
 
 ---
