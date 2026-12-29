@@ -14,6 +14,7 @@ A collection of production-ready computer vision solutions and video analytics p
 
 | Project | Domain | Key Technologies | Directory |
 |:---|:---|:---|:---|
+| **Workout Coach** | Multi-Exercise Coaching & Biomechanics HUD | MediaPipe, OpenCV, NumPy, Python | [`Workout Coach`](./Workout%20Coach) |
 | **PoseTrack-Squat-Coach** | Pose Estimation & Rep Counting | MediaPipe, OpenCV, Python | [`PoseTrack-Squat-Coach`](./PoseTrack-Squat-Coach) |
 | **YOLO-Traffic-Analyzer** | Vehicle Detection & Traffic Analytics | Ultralytics YOLO, OpenCV, Python | [`YOLO-Traffic-Analyzer`](./YOLO-Traffic-Analyzer) |
 | **YOLOv8 Helmet Detection** | Safety Compliance & Object Detection | YOLOv8, OpenCV, Python | [`YOLOv8 Helmet detection`](./YOLOv8%20Helmet%20detection) |
@@ -22,7 +23,19 @@ A collection of production-ready computer vision solutions and video analytics p
 
 ## Project Overviews
 
-### 1. PoseTrack-Squat-Coach
+### 1. Workout Coach
+
+A real-time pose estimation and exercise analytics pipeline with a glassmorphic HUD, neon skeletal tracking, set-locking, and joint-angle waveforms.
+
+**Key Features:**
+- Multi-exercise classification and rep counting (squats, lunges, push-ups, dumbbell presses, bicep curls, shoulder presses, and forearm planks).
+- Set-lock mechanism to reduce mid-set drift, plus `--exercise` and `--no-lock` CLI overrides.
+- Frame-accurate plank hold tracking (`1.0 / fps`) and 4K inference downscaling (`--max-infer-width`).
+- Responsive broadcast-style HUD with rep-flash pulses, depth bars, and live joint-angle waveforms.
+
+**Directory:** [`Workout Coach`](./Workout%20Coach)
+
+### 2. PoseTrack-Squat-Coach
 
 A computer vision-based fitness coaching system that tracks human body landmarks to analyze squat movements and automatically count repetitions.
 
@@ -36,7 +49,7 @@ A computer vision-based fitness coaching system that tracks human body landmarks
 
 **Directory:** [`PoseTrack-Squat-Coach`](./PoseTrack-Squat-Coach)
 
-### 2. YOLO-Traffic-Analyzer
+### 3. YOLO-Traffic-Analyzer
 
 An intelligent video analytics pipeline designed to monitor road traffic, detect vehicles, and generate visual traffic insights using YOLO-based object detection and tracking.
 
@@ -50,7 +63,7 @@ An intelligent video analytics pipeline designed to monitor road traffic, detect
 
 **Directory:** [`YOLO-Traffic-Analyzer`](./YOLO-Traffic-Analyzer)
 
-### 3. YOLOv8 Helmet Detection
+### 4. YOLOv8 Helmet Detection
 
 A deep learning-based safety compliance system developed using a custom-trained **YOLOv8n** model to detect helmet usage in images and video streams.
 
@@ -72,6 +85,9 @@ A deep learning-based safety compliance system developed using a custom-trained 
 
 ```text
 ComputerVision-Projects/
+│
+├── Workout Coach/
+│   └── Multi-exercise pose coaching, set-locking, and HUD overlays
 │
 ├── PoseTrack-Squat-Coach/
 │   └── Squat pose estimation and repetition counting
@@ -108,6 +124,11 @@ cd ComputerVision-Projects
 
 Navigate to the project directory you want to run.
 
+**Workout Coach**
+```bash
+cd "Workout Coach"
+```
+
 **PoseTrack-Squat-Coach**
 ```bash
 cd PoseTrack-Squat-Coach
@@ -142,12 +163,14 @@ Follow the instructions provided in the respective project README.
 | Category | Technologies |
 |:---|:---|
 | Programming Language | Python |
-| Computer Vision | OpenCV, MediaPipe |
+| Computer Vision | OpenCV, MediaPipe, NumPy |
 | Object Detection | Ultralytics YOLOv8, YOLO11 |
 | Deep Learning | PyTorch |
 | Pose Estimation | MediaPipe Pose |
 | Object Tracking | YOLO-based tracking |
 | Video Processing | OpenCV |
+
+---
 
 ## Core Areas of Expertise
 
@@ -165,7 +188,7 @@ Follow the instructions provided in the respective project README.
 
 ## License
 
-This repository is distributed under the **MIT License**. See the [`LICENSE`](./LICENSE) file for more information.
+This repository is distributed under the **MIT License**. See the [LICENSE](./LICENSE) file for more information.
 
 ---
 
@@ -177,7 +200,6 @@ Machine Learning Specialist | Data Scientist | Computer Vision Developer
 
 - **GitHub:** [@MobeenFatimaa](https://github.com/MobeenFatimaa)
 - **Kaggle:** [@mobeenfatimah](https://www.kaggle.com/mobeenfatimah)
+- **Portfolio:** [mobeenfatima.netlify.app](https://mobeenfatima.netlify.app/)
 
----
-
-*Building intelligent computer vision solutions through machine learning, deep learning, and practical AI applications.*
+Building intelligent computer vision solutions through machine learning, deep learning, and practical AI applications.
